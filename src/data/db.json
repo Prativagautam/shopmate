@@ -1,0 +1,33 @@
+{
+    "products":[{
+        "id":10001,
+        "name":"Basics to Advance React",
+        "price":30,
+        "in_stock":true
+    },
+    {
+        "id":10002,
+        "name":"Introduction to Algorithms",
+        "price":30,
+        "in_stock":true
+    },
+    {
+        "id":10003,
+        "name":"Clean Code",
+        "price":100,
+        "in_stock":false
+    },
+    {
+        "id":10004,
+        "name":"Artificial Intelligence: A Modern Approach",
+        "price":50,
+        "in_stock":false
+    },
+    {
+        "id":10005,
+        "name":"Operating System Concepts",
+        "price":40,
+        "in_stock":true
+    }
+]
+}
